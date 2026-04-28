@@ -1,0 +1,13 @@
+Grading at 11/14/2025:04:11:37.173394
+For commit ID 3425287c3c2e237ae54350de63be0aba7827e8bd
+Grading at Thu Nov 13 11:11:36 PM EST 2025
+Attempting to compile:
+rm -f  circle.o  main.o  point.o circles *~
+g++ -c -std=gnu++98 -pedantic -Wall -Werror -ggdb3 circle.cpp
+g++  -std=gnu++98 -pedantic -Wall -Werror -ggdb3  -c -o main.o main.cpp
+g++ -c -std=gnu++98 -pedantic -Wall -Werror -ggdb3 point.cpp
+g++ -std=gnu++98 -pedantic -Wall -Werror -ggdb3 -o circles  circle.o  main.o  point.o
+Found binary 'circles'
+Your output matched what we expected
+
+Overall Grade: PASSED

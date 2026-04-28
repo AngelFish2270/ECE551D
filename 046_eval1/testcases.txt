@@ -1,0 +1,26 @@
+launches-step1 sol.txt
+launches-step1 amissingfile
+launches-step1
+launches-step1 sol.txt sol1.txt
+launches-step1 sol.txt amissingfile
+launches-step1 amissingfile sol.txt
+launches-step1 1-1.txt
+
+launches-step2 sol.txt
+launches-step2 1-1.txt
+launches-step2 2-1.txt
+
+launches-step3 sol.txt launches1.txt
+launches-step3 sol.txt 3-1.txt
+
+launches-step4 sol.txt launches1.txt
+launches-step4 sol.txt
+launches-step4 sol.txt amissingfile
+launches-step4 sol.txt 3-1.txt
+launches-step4 sol.txt 3-4.txt
+launches-step4 sol.txt 3-5.txt
+launches-step4 sol.txt 3-6.txt
+launches-step4 sol.txt 3-7.txt
+launches-step4 sol.txt 3-8.txt
+launches-step4 sol.txt 3-9.txt
+launches-step4 sol.txt 3-10.txt

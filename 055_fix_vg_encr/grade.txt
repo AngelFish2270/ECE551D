@@ -1,0 +1,24 @@
+Grading at 10/17/2025:00:09:01.923593
+For commit ID aa06377decc218322c1f6454d176c38ac82ad901
+Grading at Thu Oct 16 08:08:54 PM EDT 2025
+Attempting to compile encrypt.c
+testcase1:
+your output was correct
+valgrind was clean
+#################################################
+testcase2:
+valgrind was clean
+#################################################
+testcase3:
+valgrind was clean
+#################################################
+testcase4:
+valgrind was clean
+#################################################
+testcase5:
+valgrind was clean
+#################################################
+testcase6:
+valgrind was clean
+
+Overall Grade: A

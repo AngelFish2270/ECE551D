@@ -1,0 +1,10 @@
+Grading at 11/14/2025:03:31:35.660303
+For commit ID a7e9a64ad090e4b885aad80366f6b276722870f9
+Grading at Thu Nov 13 10:31:34 PM EST 2025
+Attempting to compile:
+rm -f  main.o points *~
+g++ -c -Wall -Werror -std=gnu++98 -pedantic -ggdb3 main.cpp
+g++ -Wall -Werror -std=gnu++98 -pedantic -ggdb3 -o points  main.o
+Your output matched what we expected
+
+Overall Grade: PASSED

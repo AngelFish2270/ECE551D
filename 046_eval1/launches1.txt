@@ -1,0 +1,4 @@
+0:Earth:Venus:200:5:12000
+36:Earth:Mars:200:5:4800
+52:Venus:Jupiter:560:9:640
+29:Uranus:Neptune:4:100:25.5

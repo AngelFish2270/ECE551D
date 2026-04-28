@@ -1,0 +1,18 @@
+Grading at 10/17/2025:04:26:36.313119
+For commit ID d6f5b12b518d0b910389dca0a5caad6cab5b6e98
+Grading at Fri Oct 17 12:26:32 AM EDT 2025
+Attempting to compile:
+#################################################
+testcase1:
+Your output is correct
+valgrind was clean
+#################################################
+testcase2:
+Your output is correct
+valgrind was clean
+#################################################
+testcase3:
+Your output is correct
+valgrind was clean
+
+Overall Grade: A

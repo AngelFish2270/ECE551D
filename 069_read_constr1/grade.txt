@@ -1,0 +1,11 @@
+Grading at 11/14/2025:02:53:15.986423
+For commit ID 17ecb4bdeae88294fd2e3dd3aa65fdc96389435f
+Grading at Thu Nov 13 09:53:15 PM EST 2025
+Attempting to compile:
+g++ -std=gnu++98 -pedantic -Wall -Werror -ggdb3 -c code.cpp
+g++ -o code code.o
+Your Makefile produced a binary called 'code'
+Your file matched the expected output
+Your output matched what we expected
+
+Overall Grade: PASSED

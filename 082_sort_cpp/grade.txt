@@ -1,0 +1,37 @@
+Grading at 11/15/2025:02:10:26.972911
+For commit ID e4d8ad7d8223f4d8b35736e3c9e0061e57716958
+Grading at Fri Nov 14 09:10:20 PM EST 2025
+Looking for malloc in your files
+No uses found (good).
+Looking for free in your files
+No uses found (good).
+Looking for FILE in your files
+No uses found (good).
+Looking for realloc in your files
+No uses found (good).
+Looking for qsort in your files
+No uses found (good).
+Looking for printf in your files
+No uses found (good).
+Attempting to compile with make
+g++ -std=gnu++11 -pedantic -Wall -Werror -ggdb3 -c sortLines.cpp
+g++ -o sortLines sortLines.o
+Using sortLines..
+#################################################
+testcase1:
+testcase1 passed, your program successfully indicated a failure
+valgrind was clean
+#################################################
+testcase2:
+Your output is correct
+valgrind was clean
+#################################################
+testcase3:
+Your output is correct
+valgrind was clean
+#################################################
+testcase4:
+Your output is correct
+valgrind was clean
+
+Overall Grade: A

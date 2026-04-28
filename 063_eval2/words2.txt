@@ -1,0 +1,6 @@
+animal:dragon
+place:cave
+adjective:peculiar
+animal:walrus
+adjective:scary
+adjective:peaceful

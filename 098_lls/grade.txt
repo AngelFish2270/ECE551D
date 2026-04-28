@@ -1,0 +1,23 @@
+Grading at 12/05/2025:07:50:10.003288
+For commit ID 6701ec9347a7a02670501e92bbb8cafc42a3cd7e
+Grading at Fri Dec  5 02:50:06 AM EST 2025
+-----------------------------------------------
+testcase 1 : Testing with LinkedList<int>
+...compiling...
+The code compiled.
+Your file matched the expected output
+Testcase passed 
+-----------------------------------------------
+testcase 2 : Testing with LinkedList<std::string>
+...compiling...
+The code compiled.
+Your file matched the expected output
+Testcase passed 
+-----------------------------------------------
+testcase 3 : Testing with LinkedList<(a custom class we wrote)>
+...compiling...
+The code compiled.
+Your file matched the expected output
+Testcase passed 
+
+Overall Grade: A

@@ -1,0 +1,17 @@
+Grading at 10/15/2025:16:30:51.193460
+For commit ID 76b1ea511e0434cc5d211a9b31132a1778605465
+Grading at Wed Oct 15 12:30:46 PM EDT 2025
+Attempting to compile breaker.c 
+gcc -Wall -Werror -std=gnu99 -pedantic -o breaker breaker.c
+testcase1 passed
+#################################################
+testcase2:
+testcase2 passed
+#################################################
+testcase3:
+testcase3 passed
+#################################################
+testcase4:
+testcase4 passed
+
+Overall Grade: A

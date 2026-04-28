@@ -1,0 +1,2 @@
+Count up from 1 to 2n+2(inclusive), call each number i:
+      Print 3n+2(i-1)

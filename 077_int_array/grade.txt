@@ -1,0 +1,23 @@
+Grading at 11/14/2025:18:15:43.320085
+For commit ID 177b2a5954c782acbe40d6e65ef61d831d821df5
+Grading at Fri Nov 14 01:15:36 PM EST 2025
+Attempting to compile:
+rm -f *.o  *~ intArrayTest
+#################################################
+testcase1:
+Your output is correct
+valgrind was clean
+#################################################
+testcase2:
+Your output is correct
+valgrind was clean
+#################################################
+testcase3:
+Your output is correct
+valgrind was clean
+#################################################
+testcase4:
+Your output is correct
+valgrind was clean
+
+Overall Grade: A

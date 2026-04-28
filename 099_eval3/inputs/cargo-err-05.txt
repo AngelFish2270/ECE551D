@@ -1,0 +1,1 @@
+fireworks,Mordor,Sarth,100,hazardous-explosive,container

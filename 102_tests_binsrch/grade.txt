@@ -1,0 +1,103 @@
+Grading at 12/05/2025:08:33:24.365920
+For commit ID 0e4c5b7c907db4b51b5b3fb1ce38ddfa24491880
+Grading at Fri Dec  5 03:33:19 AM EST 2025
+**Testing broken implementation 1 **
+-------------------------------------
+
+Starting binary search tests...
+
+**Testing broken implementation 2 **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+
+**Testing broken implementation 3 **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+
+**Testing broken implementation 4 **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+
+**Testing broken implementation 5 **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+
+**Testing broken implementation 6 **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+Zero at boundary test passed
+All positive test passed
+All negative test passed
+Single element test passed
+Empty range test passed
+Large range test passed
+Function always zero test passed
+No zero crossing test passed
+Invocation count test passed
+Negative range test passed
+Very small range test passed
+Edge cases test passed
+
+**Testing broken implementation 7 **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+
+**Testing broken implementation 8 **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+
+**Testing correct implementation **
+-------------------------------------
+
+Starting binary search tests...
+Basic positive slope test passed
+Basic negative slope test passed
+Zero in range test passed
+Zero at boundary test passed
+All positive test passed
+All negative test passed
+Single element test passed
+Empty range test passed
+Large range test passed
+Function always zero test passed
+No zero crossing test passed
+Invocation count test passed
+Negative range test passed
+Very small range test passed
+Edge cases test passed
+Precision test passed
+Mixed cases test passed
+
+All tests passed successfully!
+
+Your tests identified the problems with all broken programs
+
+Overall Grade: PASSED

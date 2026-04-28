@@ -1,0 +1,1 @@
+story-step4 -n words.txt story0.txt

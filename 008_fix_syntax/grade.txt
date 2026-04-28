@@ -1,0 +1,11 @@
+Grading at 09/06/2025:20:46:40.820891
+For commit ID 839f9a6f759bb0275534201d73d237d39c306fce
+Grading at Sat Sep  6 04:46:40 PM EDT 2025
+Checking errors.txt
+Your file matched the expected output
+errors.txt is correct.
+Checking the syntax is code.c
+code.c has legal syntax
+Your file matched the expected output
+
+Overall Grade: PASSED
